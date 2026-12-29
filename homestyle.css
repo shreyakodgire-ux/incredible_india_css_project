@@ -1,0 +1,41 @@
+.explore{
+    color: rgb(52, 52, 122);
+    text-align: center;
+     margin-top: 30px;
+}
+.discover{
+    color: gray;
+    text-align: center;
+    margin-top: 0px;
+}
+.popular{
+    color: green;
+    text-align: center;
+}
+.village{
+        color: green;
+}
+.des{
+    color: gray;
+}
+.all{
+    background-color: rgb(161, 225, 255);
+    width: 440px;
+    height: 230px;
+    padding-top: 10px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+.list{
+    color: rgb(134, 6, 6);
+}
+.featured{
+    color: green;
+}
+.last{
+    color:rgb(134, 6, 6) ;
+    text-align: center;
+}
+.blue{
+    color: rgb(6, 6, 168);
+}
